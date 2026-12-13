@@ -1,0 +1,7 @@
+# makepkg output
+/src/
+/pkg/
+/grayjay/
+*.pkg.tar.zst
+*.pkg.tar.zst.sig
+*.src.tar.gz
